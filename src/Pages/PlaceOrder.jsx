@@ -1,6 +1,6 @@
 import React, { useContext, useEffect, useState } from 'react'
 import Title from '../Components/Title'
-import CartTotal from '../Components/cartTotal'
+import CartTotal from '../Components/CartTotal'
 import { assets } from '../assets/assets'
 import { contextapi } from '../Components/Shopcontext'
 

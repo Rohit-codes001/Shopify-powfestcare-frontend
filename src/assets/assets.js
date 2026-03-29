@@ -59,7 +59,6 @@ export let assets = {
     p_img8_1,
     p_img9_1,
     p_img10_1,
-    p_img12_1,
     p_img13_1,
     p_img14_1,
     exchange_icon,
