@@ -176,16 +176,6 @@ export let products = [
         category: "Toys"
     },
 
-    {
-        _id: '110',
-        name: "Pet toys very soft toys",
-        image: [p_img12_1],
-        price: "165",
-        description: "Premium quality pet clothing designed for comfort , style and durability.Perfect for everyday wear and all seasons",
-        size: ['S', 'M', "L", "XL"],
-        bestseller: true,
-        category: "Toys"
-    },
 
     {
 
