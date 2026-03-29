@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState } from 'react'
 import { contextapi } from '../Components/Shopcontext'
 import { MdDelete } from "react-icons/md";
-import CartTotal from '../Components/cartTotal';
+import CartTotal from '../Components/CartTotal'
 
 
 function Cart() {

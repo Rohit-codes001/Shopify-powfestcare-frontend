@@ -2,7 +2,7 @@ import React, { useContext } from 'react'
 import { contextapi } from './Shopcontext'
 import Title from '../Components/Title'
 
-function cartTotal({text1}) {
+function CartTotal({text1}) {
     
     let {cartTotal} = useContext(contextapi)
     return (
@@ -30,4 +30,4 @@ function cartTotal({text1}) {
     )
 }
 
-export default cartTotal
+export default CartTotal
